@@ -25,13 +25,6 @@ Before final review
 1. The lib should build with both Base SDK 6 and Base SDK 7. In either case,
 the tests should run without errors in iPhone and iPad simulators in both iOS 6 and iOS 7.
 
-Base SDK                6                   7
------------------------------------------------------------------
-iPhone (iOS 6)          ?                   ?
-iPhone (iOS 7)          ?                   ?
-iPad   (iOS 6)          ?                   ?
-iPad   (iOS 7)          ?                   ?
-
 2. The tests should include tests for garbage responses from the server
 
     a. timeout
