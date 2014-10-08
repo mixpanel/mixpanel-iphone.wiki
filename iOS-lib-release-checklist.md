@@ -3,11 +3,11 @@
    - Find it on the internet, or ask Alex Hofsteede or Kyle Warren.
 2. Make sure your branch is up to date with master.
 4. Run HelloMixpanelTests in a combination of these scenarios.
-   - Base SDKs: 6, 7
-   - Deployment Targets: 6, 7
-   - Simulators: 3.5inch, 4inch, iPad
-   - Devices: iPhone4S, iPhone5, iPhone 5S
-   - Simulator OS: 6, 7
+   - Base SDKs: 6, 7, 8
+   - Deployment Targets: 6, 7, 8
+   - Simulators: iPhone 3.5inch, iPhone 4inch, iPhone6, iPhone 6+, iPad
+   - Devices: iPhone4S, iPhone5, iPhone6, iPhone 5S
+   - Simulator OS: 6, 7, 8
 5. As well as unit tests, do a basic sanity test on a phone where you look at
    the output log and make sure events are getting queued/flushed, check
    backgrounding / killing the app, make sure events and properties don't get
