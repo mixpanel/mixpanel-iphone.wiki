@@ -17,6 +17,7 @@
 7. Use the following commands in the mixpanel-ios directory to update the header documentation, and commit the result in both `mixpanel-iphone` and `analytics` repos
     ```bash
     #!/bin/bash
+    rm -rf ./Docs/HeaderDoc
     headerdoc2html -q -o ./Docs ./Mixpanel/Mixpanel.h
     mv ./Docs/Mixpanel_h ./Docs/HeaderDoc
     cp -r ./Docs/HeaderDoc/* ../analytics/media/doctyl/uploads/iPhone-spec/
