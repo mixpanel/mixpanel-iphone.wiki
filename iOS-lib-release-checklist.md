@@ -27,5 +27,6 @@
 9. Go to github releases page and create a new release, with the best, most user-friendly explanation you can muster.
 10. Release it.
 11. Register for ```pod trunk``` http://guides.cocoapods.org/making/getting-setup-with-trunk.html and use ```pod trunk push Mixpanel.podspec``` to add the new release to cocoapods. Check https://github.com/CocoaPods/Specs/tree/master/Specs/Mixpanel to make sure you were successful.
-12. Talk to Kavodel about what you just released. He will send out an email to the dev mailing list.
-13. Update this page with any information you found missing.
+12. Update any GitHub issues that have been waiting for this release.
+13. Talk to Kavodel about what you just released. He will send out an email to the dev mailing list.
+14. Update this page with any information you found missing.
