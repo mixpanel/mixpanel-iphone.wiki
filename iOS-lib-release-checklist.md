@@ -23,7 +23,7 @@
     ```
 
 8. Create a tag for the new version. Format is "v1.2.3" (using semantic versioning http://semver.org/ ) and push it.
-9. Run the `pod spec lint Mixpanel.podspec` in the mixpanel-iphone folder and verify that the file is validated -- otherwise it will not be accepted by Cocoapods. The lint tool will grab the code from the tag you specify in the Mixpanel.podspec, so you can only run this once you have pushed the new tag.
+9. Run the `pod spec lint Mixpanel.podspec` in the mixpanel-iphone folder and verify that the file is validated -- otherwise it will not be accepted by Cocoapods. The lint tool will grab the code from the tag you specify in the `Mixpanel.podspec`, so you can only run this once you have pushed the new tag.
 9. Go to github releases page and create a new release, with the best, most user-friendly explanation you can muster.
 10. Release it.
 11. Register for ```pod trunk``` http://guides.cocoapods.org/making/getting-setup-with-trunk.html and use ```pod trunk push Mixpanel.podspec``` to add the new release to cocoapods. Check https://github.com/CocoaPods/Specs/tree/master/Specs/Mixpanel to make sure you were successful.
