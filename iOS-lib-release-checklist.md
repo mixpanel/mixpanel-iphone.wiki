@@ -12,7 +12,7 @@
    backgrounding / killing the app, make sure events and properties don't get
    lost.
 6. Once you are satisfied the code is good, merge into master.
-7. Update the `#define VERSION` in `Mixpanel.m`, and change the version number in `Mixpanel.podspec`
+7. Update the `#define VERSION` in `Mixpanel.m`, and change the version number in `Mixpanel.podspec`. Make sure to commit the changes so a new SHA is created, before creating the tag.
 7. Use the following commands in the mixpanel-ios directory to update the header documentation, and commit the result in both `mixpanel-iphone` and `analytics` repos
     ```bash
     #!/bin/bash
