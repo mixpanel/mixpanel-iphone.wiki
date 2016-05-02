@@ -31,6 +31,5 @@
 `carthage build --no-skip-current`  
 `carthage archive Mixpanel`  
 13. Attach `Mixpanel.framework.zip` to the release on GitHub
-13. Update any GitHub issues that have been waiting for this release.
-14. Talk to Kavodel about what you just released. He will send out an email to the dev mailing list.
-14. Update this page with any information you found missing.
+14. Update any GitHub issues that have been waiting for this release.
+15. Update this page with any information you found missing.
